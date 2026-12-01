@@ -15,9 +15,9 @@ def get_timeline_count(grid : list) -> int:
                 track_beams[x + 1] += track_beams[x]
                 track_beams[x - 1] += track_beams[x]
                 track_beams.pop(x)
-        # y = [track_beams[j] if track_beams[j] else 0 for j in range(size_x)]
+        y = [track_beams[j] if track_beams[j] else 0 for j in range(size_x)]
         # print(track_beams)
-        # print(y)
+        print(y)
         
 
     
@@ -34,8 +34,10 @@ if __name__ == "__main__":
         if not line:
             continue
         grid.append(line.strip())
+    
+    get_timeline_count(grid)
 
-    print(get_timeline_count(grid))
+    # print(get_timeline_count(grid))
 
 
 
